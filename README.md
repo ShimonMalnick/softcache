@@ -16,6 +16,7 @@
   <a href="https://huggingface.co/spaces/ShimonM/softcache"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Demo-Hugging%20Face%20Space-ffd21e" alt="Hugging Face demo"></a>
   <a href="https://registry.comfy.org/nodes/softcache"><img src="https://img.shields.io/badge/ComfyUI-Registry-2B2B2B" alt="ComfyUI Registry"></a>
   <a href="https://pypi.org/project/softcache/"><img src="https://img.shields.io/pypi/v/softcache?color=3775A9" alt="PyPI"></a>
+  <a href="https://github.com/vipshop/cache-dit/blob/main/docs/user_guide/CACHE_API.md"><img src="https://img.shields.io/badge/cache--dit-integrated-6C3FC5" alt="cache-dit"></a>
 </p>
 
 <p align="center">
@@ -142,6 +143,17 @@ Needs the NVIDIA Container Toolkit. The image runs the CLI, so every flag in *Op
 ## ComfyUI
 
 FLUX nodes for ComfyUI: see [`comfyui/ComfyUI-SoftCache`](comfyui/ComfyUI-SoftCache/README.md).
+
+## cache-dit
+
+SoftCache is also built into [cache-dit](https://github.com/vipshop/cache-dit) (v1.5.8+) as an opt-in DBCache mode, with Residual Motion as a calibrator ([#1418](https://github.com/vipshop/cache-dit/pull/1418)).
+
+```bash
+pip install -U cache-dit
+python3 -m cache_dit.generate flux \
+    --cache-config 'type=SoftCache,ws=1,mc=-1,mcc=-1,seacache_feature_shape=64x64,softcache_tau=0.5' \
+    --calibrator-config type=residual_motion
+```
 
 ## Acknowledgements
 
