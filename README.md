@@ -8,6 +8,8 @@
   Shai Avidan<sup>1</sup>
   <br>
   <sup>1</sup>Tel Aviv University &nbsp;&nbsp; <sup>2</sup>Reichman University
+  <br><br>
+  <b>ICLR 2027</b>
 </p>
 
 <p align="center">
